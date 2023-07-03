@@ -29,11 +29,11 @@ Usage: java -jar JNDIExploit-[version].jar [options]
     * ```JettyEcho```: Jetty7,8,9版本命令执行回显, 通过添加自定义```header``` ```cmd: whoami``` 的方式传递想要执行的命令
     * ```WindowsEcho```: Windows 命令执行回显, 只执行了whoami
     * ```LinuxEcho1```: Linux 命令执行回显, 只执行了id，
-      + 原理是遍历当前进程 fd 目录下的所有和 socket 相关的 fd 文件，并输出结果;
-      + 缺陷：1. 会影响同一时间点所有访问网站的用户（也会看到自定义回显的结果）; 2. 在8次左右有可能导致应用崩溃 
+        + 原理是遍历当前进程 fd 目录下的所有和 socket 相关的 fd 文件，并输出结果;
+        + 缺陷：1. 会影响同一时间点所有访问网站的用户（也会看到自定义回显的结果）; 2. 在8次左右有可能导致应用崩溃
     * ```LinuxEcho2```: Linux 命令执行回显, 只执行了id
-      + 原理：通过延迟等方法来确定唯一正确的 fd 文件;
-      + 不会影响访问网站的其他用户，也不会导致应用崩溃;
+        + 原理：通过延迟等方法来确定唯一正确的 fd 文件;
+        + 不会影响访问网站的其他用户，也不会导致应用崩溃;
     * ```AllEcho```: 自动选择命令执行回显, 通过添加自定义```header``` ```cmd: whoami``` 的方式传递想要执行的命令
     * ```qi4l```：用于执行命令，如果命令有特殊字符，支持对命令进行 Base64编码后传输
 
@@ -508,7 +508,7 @@ BC ：BCEL Classloader - 通过 ..bcel...ClassLoader.loadClass().newInstance() �
 
 + 自定义链子
 
-在 `com.nu1r.jndi.gadgets` 下新建JAVA文件，并实现接口 ObjectPayload 后在 getObject 方法中编写链子逻辑即可。
+在 `com.qi4l.jndi.gadgets` 下新建JAVA文件，并实现接口 ObjectPayload 后在 getObject 方法中编写链子逻辑即可。
 使用
 
 ```
@@ -521,26 +521,10 @@ BC ：BCEL Classloader - 通过 ..bcel...ClassLoader.loadClass().newInstance() �
 
 + 自定义内存马
 
-在 `com.nu1r.jndi.template` 下新建 JAVA 文件并将主要实现方法写在静态代码块中。
+在 `com.qi4l.jndi.template` 下新建 JAVA 文件并将主要实现方法写在静态代码块中。
 
 额外方法与 shell 通过 javassist 引入 `com.qi4l.jndi.template.shell.MemShellPayloads`(最小化有效负载的大小)
 
 使用与上面内存马使用一致
 
 ---
-
-# 👮免责声明
-
-该工具仅用于安全自查检测
-
-由于传播、利用此工具所提供的信息而造成的任何直接或者间接的后果及损失，均由使用者本人负责，作者不为此承担任何责任。
-
-本人拥有对此工具的修改和解释权。未经网络安全部门及相关部门允许，不得善自使用本工具进行任何攻击活动，不得以任何方式将其用于商业目的。
-
-# 🦚TODO
-
-GroovyBypass路由与WebsphereBypass路由的具体实现功能还在思考中
-
-# 🐲建议
-
-本项目用JDK1.8.0_332开发，不推荐用高于11的JDK，可能会出现错误
