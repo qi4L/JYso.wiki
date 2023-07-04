@@ -11,10 +11,10 @@ Usage: java -jar JNDIExploit-[version].jar --jndi [options]
     -rP, --rmiPort  rmi bind port (default: 1099)
     -lP, --ldapPort Ldap bind port (default: 1389)
     -hP, --httpPort Http bind port (default: 3456)
-    -g,  --gadgets   Show gadgets (default: false)
+    -g,  --gadgets  Show gadgets (default: false)
     -c,  --command  RMI this command
     -h,  --help     Show this help
-    --jndi start JNDImode
+    --jndi          start JNDImode
 ```
 
 一般启动示例
@@ -22,7 +22,7 @@ Usage: java -jar JNDIExploit-[version].jar --jndi [options]
 java -jar JNDIExploit-[version].jar --jndi -i 127.0.0.1
 ```
 
-* 目前支持的所有 ```PayloadType``` 为
+* 目前支持的所有 ```Echo``` 为
   * ```Bypass```: 用于rmi本地工厂类加载，通过添加自定义```header``` ```cmd: whoami``` 的方式传递想要执行的命令
   * ```TomcatEcho```: 用于在中间件为 ```Tomcat``` 时命令执行结果的回显，通过添加自定义```header``` ```cmd: whoami```
     的方式传递想要执行的命令
