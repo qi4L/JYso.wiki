@@ -270,6 +270,13 @@ Memory Horse Description：
 * ```TomcatExecutor```: Executor memory horse, `cmd command echo`
 * ```TomcatUpgrade```: TomcatUpgrade memory horse, `cmd command echo`
 * ```Struts2ActionMS```: Action type memory horse
+* ```cmsMSBYNC```: Bypass Nginx, CDN proxy restrictions WebSocket horse, path `/x`
+* ```proxyMSBYNC```: Bypass Nginx, CDN proxy restrictions WebSocket horse, path`/x`
+* ```WsResin```: Resin WebSocket horse, request header`Upgrade: websocket`
+* ```MsTSJser```: WebSocket horse and path suitable for Tomcat, Spring, and Jetty`/cmd`
+* ```MsTSJproxy```: WebSocket horse and path suitable for Tomcat, Spring, and Jetty`/proxy`
+* ```WsWeblogic```: WebSocket horse that matches Weblogic, path`/path`
+* ```WSWebsphereProxy```: WebSocket horse for Websphere, path`/path`
 
 ---
 
