@@ -830,7 +830,7 @@ usage: JYso-[version].jar [-ch <arg>] [-dcfp <arg>] [-dl <arg>] [-dt <arg>] [-f 
 
 Recommended Usage: -yso -g [payload] -p '[command]' -dt 1 -dl 50000 -o -i -f evil.ser
 If you want your payload being extremely short，you could just use:
-java -jar JYso-[version].jar -yso -g [payload] -p '[command]' -i -f evil.ser
+java -jar JYso-[version].jar -yso 1 -g [payload] -p '[command]' -i -f evil.ser
 ```
 
 ## 2.1 利用方式
