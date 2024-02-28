@@ -1,5 +1,6 @@
 # 1 JNDIExploit 用法
 
+```payload不区分大小写```
 ```所有使用示例，用的是Yakit的FUZZ语法```
 
 使用 ```java -jar JYso-[version].jar --jndi -h``` 查看参数说明，其中 ```--ip``` 参数为必选参数
@@ -658,6 +659,8 @@ BC ：BCEL Classloader - 通过 ..bcel...ClassLoader.loadClass().newInstance() �
 ---
 
 # 2 ysoserial用法
+
+```payload不区分大小写```
 
 项目支持利用链展示：
 
