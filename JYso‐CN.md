@@ -1,6 +1,7 @@
 # 1 JNDIExploit 用法
 
 ```payload不区分大小写```
+
 ```所有使用示例，用的是Yakit的FUZZ语法```
 
 使用 ```java -jar JYso-[version].jar --jndi -h``` 查看参数说明，其中 ```--ip``` 参数为必选参数
