@@ -199,18 +199,18 @@ http://127.0.0.1:3456/setRoute?a=Deserialization/CommonsCollections6/command/Bas
 
 - t 选择内存马的类型
     - 不指定类型就默认为冰蝎马
-    - bx: 冰蝎内存马，```key: nu1ryyds```, ```Referer：https://nu1r.cn/```
-    - gz: 哥斯拉内存马，```pass: nu1r```, ```Referer：https://nu1r.cn/```
-    - gzraw: 哥斯拉 raw 类型的内存马, ```pass: nu1r```, ```Referer：https://nu1r.cn/```
+    - bx: 冰蝎内存马，```key: nu1ryyds```, ```Referer：https://QI4L.cn/```
+    - gz: 哥斯拉内存马，```pass: nu1r```, ```Referer：https://QI4L.cn/```
+    - gzraw: 哥斯拉 raw 类型的内存马, ```pass: nu1r```, ```Referer：https://QI4L.cn/```
     - cmd: cmd命令回显内存马
     - sou5: suo5 隧道马
 - a：是否继承恶意类 AbstractTranslet
 - o：使用反射绕过
 - w：Windows下使用Agent写入
 - l：Linux下使用Agent写入
-- u：内存马绑定的路径,default [/qi4l]
+- u：内存马绑定的路径,default [/QI4L]
 - pw：内存马的密码,default [p@ssw0rd]
-- r：内存马 Referer check,default [https://nu1r.cn/]
+- r：内存马 Referer check,default [https://QI4L.cn/]
 - h：通过将文件写入$JAVA_HOME来隐藏内存shell，目前只支持 SpringControllerMS
 - ht：隐藏内存外壳，输入1:write /jre/lib/charsets.jar 2:write /jre/classes/
 
