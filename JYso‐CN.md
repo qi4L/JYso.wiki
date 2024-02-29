@@ -199,9 +199,9 @@ http://127.0.0.1:3456/setRoute?a=Deserialization/CommonsCollections6/command/Bas
 
 - t 选择内存马的类型
     - 不指定类型就默认为冰蝎马
-    - bx: 冰蝎内存马，```key: nu1ryyds```, ```Referer：https://QI4L.cn/```
-    - gz: 哥斯拉内存马，```pass: nu1r```, ```Referer：https://QI4L.cn/```
-    - gzraw: 哥斯拉 raw 类型的内存马, ```pass: nu1r```, ```Referer：https://QI4L.cn/```
+    - bx: 冰蝎内存马，```key: 3c6e0b8a9c15224a```, ```Referer：https://QI4L.cn/```
+    - gz: 哥斯拉内存马，```pass: p@ssw0rd```, ```Referer：https://QI4L.cn/```
+    - gzraw: 哥斯拉 raw 类型的内存马, ```pass: p@ssw0rd```, ```Referer：https://QI4L.cn/```
     - cmd: cmd命令回显内存马
     - sou5: suo5 隧道马
 - a：是否继承恶意类 AbstractTranslet
