@@ -983,8 +983,8 @@ java -jar JYso-[version].jar -yso 1 -g CommonsBeanutils1 -p 'EX-MS-TEXMSFromThre
 
 除了单独的参数外，其余参数与 payload 的参数保持一致
 
-- JBoss.java
-- JenkinsCLI.java
+- JBoss
+- JenkinsCLI
 - JenkinsListener
 - JenkinsReverse
 - JMXInvokeMBean
