@@ -673,6 +673,7 @@ usage: JYso-[version].jar [-ch <arg>] [-dcfp <arg>] [-dl <arg>] [-dt <arg>] [-f 
  -pw,--password <arg>                        Behinder 或 Godzilla 密码，默认 [p@ssw0rd]
  -rh,--rhino                                 使用Rhino Engine 把内存马代码转换为JS
  -u,--url <arg>                              MemoryShell绑定url模式，默认[/QI4L]
+ -utf,--utf8-Overlong-Encoding               UTF-8 Overlong Encoding Bypass waf
  -yso,--ysoserial <arg>                      Java deserialization
 
 
