@@ -6,6 +6,8 @@
 
 - 支持引用远程类加载方式打入（Basic路由）
 - 支持本地工厂类加载方式打入（TomcatBypass路由）
+- GroovyBypass路由
+- WebsphereBypass路由
 
 使用 ```java -jar JYso-[version].jar -j -h``` 查看参数说明，其中 ```--ip``` 参数为必选参数
 
