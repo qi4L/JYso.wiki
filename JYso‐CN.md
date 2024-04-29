@@ -360,7 +360,8 @@ java -jar JYso-[version].jar -y -g [Gadget] -p "CC:CommonsCollections6:b3BlbiAtY
      CommonsBeanutils2                           @CCKUAILONG                            commons-beanutils:1.9.2                                                                                                                                                             
      CommonsBeanutils2JDBC                       @QI4L                                  commons-beanutils:1.9.2  
      CommonsBeanutils3
-     CommonsBeanutils4                                                                                                                                                           
+     CommonsBeanutils4
+     CommonsBeanutils5                                                                  commons-beanutils:1.6.1                                                                                         
      CommonsBeanutils2NOCC                                                              commons-beanutils:1.8.3, commons-logging:1.2                                                                                                                                        
      CommonsBeanutilsAttrCompare                 @水滴                                   commons-beanutils:1.9.2                                                                                                                                                           
      CommonsBeanutilsAttrCompare183              @SummerSec                             commons-beanutils:1.8.3                                                                                                                                                             
