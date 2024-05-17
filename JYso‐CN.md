@@ -22,7 +22,7 @@
         - com.alibaba.druid.pool.DruidDataSourceFactory
         - org.apache.tomcat.jdbc.pool.DataSourceFactory
 
-## 1.2 JNDI使用帮助
+## 1.2 JNDI启动参数
 
 使用 ```java -jar JYso-[version].jar -j -h``` 查看参数说明，其中 ```--ip``` 参数为必选参数
 
@@ -55,6 +55,8 @@ java -jar JYso-[version].jar -j -i 127.0.0.1
 ```shell
 java -jar JYso-[version].jar -j -i 127.0.0.1 -u "dc=ex" -p "123456"
 ```
+
+[![asciicast](https://asciinema.org/a/jDcFyUJWfkXRbbYyIkt919x0n.svg)](https://asciinema.org/a/jDcFyUJWfkXRbbYyIkt919x0n)
 
 + 对于BCEL这种超长请求，可以从http处取参，来减少请求长度
 
