@@ -51,8 +51,6 @@ java -jar JYso-[version].jar -j -i 127.0.0.1
 
 [![asciicast](https://asciinema.org/a/IpKImm029Km6tLuq7FQ3s5kp0.svg)](https://asciinema.org/a/IpKImm029Km6tLuq7FQ3s5kp0)
 
-<script src="https://asciinema.org/a/IpKImm029Km6tLuq7FQ3s5kp0.js" id="asciicast-IpKImm029Km6tLuq7FQ3s5kp0" async="true"></script>
-
 + 需要账号密码认证的情况下
 ```shell
 java -jar JYso-[version].jar -j -i 127.0.0.1 -u "dc=ex" -p "123456"
