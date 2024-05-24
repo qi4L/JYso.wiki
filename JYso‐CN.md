@@ -1,6 +1,7 @@
 # JNDI
 
 **Gadget不区分大小写**
+**Payload不区分大小写**
 
 ## JNDI路由
 
