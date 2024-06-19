@@ -520,7 +520,7 @@ java -jar JYso-[version].jar -y -g [payload] -p '[command]' -i -f evil.ser
 - CommonsCollections9
 - CommonsCollectionsK3
 - CommonsCollectionsK4
-- commonscollectionsK5
+- CommonscollectionsK5
 
 本项目为其拓展了除了 Runtime 执行命令意外的多种利用方式，具体如下：
 
