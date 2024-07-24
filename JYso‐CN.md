@@ -324,7 +324,7 @@ java -jar JYso-[version].jar -y -g [Gadget] -p "[EX-MemShellClass]"
 ## RMI 内存马
 
 对于 RMIBindTemplate
-是在目标服务器上的指定端口启动注册中心（如果没有），并向其中绑定恶意的后门类，配合 `exploit.org.qi.ysuserial.RMIBindExploit`
+是在目标服务器上的指定端口启动注册中心（如果没有），并向其中绑定恶意的后门类，配合 `com.qi4l.jndi.exploit.RMIBindExploit`
 进行命令执行
 
 目前支持的直打内存马的类型包括 Tomcat、Jetty、JBoss/Wildfly、Websphere、Resin、Spring。
