@@ -490,6 +490,8 @@ usage: JYso-[version].jar [-ch <arg>] [-dcfp <arg>] [-dl <arg>] [-dt <arg>] [-f 
  -gen,--gen-mem-shell                        将内存 Shell 类保存为class文件
  -gzk,--godzilla-key <arg>                   Godzilla key,default [key]
  -h,--hide-mem-shell                         对检测工具隐藏内存外壳（类型2仅支持SpringControllerMS）
+ -he1,--Hessian1                             Hessian1 Output
+ -he2,--Hessian2                             Hessian2 Output
  -hk,--header-key <arg>                      MemoryShell 标头检查，请求标头密钥，默认 [Referer]
  -ht,--hide-type <arg>                       隐藏内存shell，输入1：write /jre/lib/charsets.jar 2：write /jre/classes/
  -hv,--header-value <arg>                    MemoryShell 标头检查,请求标头值,默认 [https://QI4L.cn/]
