@@ -481,6 +481,7 @@ java -jar JYso-[version].jar -y -g [Gadget] -p "CC:CommonsCollections6:b3BlbiAtY
 
 usage: JYso-[version].jar [-ch <arg>] [-dcfp <arg>] [-dl <arg>] [-dt <arg>] [-f <arg>] [-g <arg>] [-gen] [-gzk <arg>] [-h] [-hk <arg>] [-ht <arg>] [-hv <arg>] [-i] [-mcl] [-n <arg>] [-ncs] [-o] [-p
        <arg>] [-pw <arg>] [-rh] [-u <arg>] [-yso <arg>]
+ -b64,--base64                               base64编码输出结果
  -ch,--cmd-header <arg>                      请求头，将命令传递给执行，默认[X-Token-Data]
  -dcfp,--define-class-from-parameter <arg>   使用 DefineClassFromParameter 时自定义参数名称
  -dl,--dirty-length <arg>                    使用类型 1 或 3 时的脏数据长度/使用类型 2 时的嵌套循环计数
