@@ -403,6 +403,9 @@ java -jar JYso-[version].jar -y -g [Gadget] -p "CC:CommonsCollections6:b3BlbiAtY
      C3P03                                       @QI4L                                  c3p0:0.9.5.2, mchange-commons-java:0.2.11, tomcat:8.5.35, groovy:2.3.9                                                                                                              
      C3P04                                       @QI4L                                  c3p0:0.9.5.2, mchange-commons-java:0.2.11, tomcat:8.5.35, snakeyaml:1.30                                                                                                            
      C3P092                                      @mbechler                              c3p0:0.9.2-pre2-RELEASE ~ 0.9.5-pre8, mchange-commons-java:0.2.11                                                                                                                   
+     C3P0JDBC                                    @Unam4                                 c3p0:0.9.5.2, com.alibaba.fastjson1.X                               
+     C3P0JNDI                                    @Unam4                                 c3p0:0.9.5.2, com.alibaba.fastjson1.X                               
+     C3P0JNDI2                                   @Unam4                                 c3p0:0.9.5.2, com.alibaba.fastjson1.X
      Click1                                      @artsploit                             click-nodeps:2.3.0, javax.servlet-api:3.1.0                                                                                                                                         
      Clojure                                     @JackOfMostTrades                      clojure:1.8.0                                                                                                                                                                       
      CommonsBeanutils1                           @frohoff                               commons-beanutils:1.9.2, commons-collections:3.1, commons-logging:1.2                                                                                                               
@@ -435,6 +438,9 @@ java -jar JYso-[version].jar -y -g [Gadget] -p "CC:CommonsCollections6:b3BlbiAtY
      CommonsCollections11                                                                                                                                                                                                                                                   
      CommonsCollections12                                                               commons-collections:3.2.1
      CommonsCollections13                        @Jayl1n                                commons-collections:3.2.1
+     CommonsCollections14                        @Unam4                                 commons-collections:3.1                                             
+     CommonsCollections15                        @Unam4                                 commons-collections:3.1                                             
+     CommonsCollections16                        @Unam4                                 commons-collections:3.1, jdk<=8u70
      CommonsCollectionsK1                                                               commons-collections:3.1                                                                                                                                                                                                                                                                                                                                                    
      CommonsCollectionsK2                                                               commons-collections:4.0                                                                                                                                                             
      CommonsCollectionsK3                        @matthias_kaiser                       commons-collections:3.1                                                                                                                                                             
@@ -445,6 +451,7 @@ java -jar JYso-[version].jar -y -g [Gadget] -p "CC:CommonsCollections6:b3BlbiAtY
      Fastjson2
      FileUpload1                                                                                                                                                                                                                                                              
      Groovy1                                     @frohoff                               groovy:2.3.9                                                                                                                                                                        
+     Groovy2                                     @Unam4                                 groovy <2.4.3
      Hibernate1                                  @mbechler                              hibernate-core:4.3.11.Final, aopalliance:1.0, jboss-logging:3.3.0.Final, javax.transaction-api:1.2, dom4j:1.6.1                                                                     
      Hibernate2                                  @mbechler                              hibernate-core:4.3.11.Final, aopalliance:1.0, jboss-logging:3.3.0.Final, javax.transaction-api:1.2, dom4j:1.6.1                                                                     
      JBossInterceptors1                          @matthias_kaiser                       javassist:3.12.1.GA, jboss-interceptor-core:2.0.0.Final, cdi-api:1.0-SP1, javax.interceptor-api:3.1, jboss-interceptor-spi:2.0.0.Final, slf4j-api:1.7.21                            
@@ -506,6 +513,7 @@ usage: JYso-[version].jar [-ch <arg>] [-dcfp <arg>] [-dl <arg>] [-dt <arg>] [-f 
  -rh,--rhino                                 使用Rhino Engine 把内存马代码转换为JS
  -u,--url <arg>                              MemoryShell绑定url模式，默认[/QI4L]
  -utf,--utf8-Overlong-Encoding               UTF-8 Overlong Encoding Bypass waf
+ -x,--XStream <arg>                          Generate Xstream serialization xml
  -y,--ysoserial <arg>                        Java deserialization
 
 
