@@ -31,17 +31,22 @@
 ```
 Usage: java -jar JYso-[version].jar -j [options]
   Options:
-  * -i,  --ip       Local ip address  (default: 127.0.0.1)
-    -rP, --rmiPort  rmi bind port (default: 1099)
-    -lP, --ldapPort Ldap bind port (default: 1389)
-    -hP, --httpPort Http bind port (default: 3456)
-    -g,  --gadgets  Show gadgets (default: false)
-    -c,  --command  RMI this command
-    -h,  --help     Show this help
-    -ak  --AESkey   AES+BAse64 decryption of routes
-    -u   --user     ldap bound account
-    -p   --PASSWD   ldap binding password
-    -j   --jndi     start JNDImode
+  * -i,  --ip         Local ip address  (default: 0.0.0.0)
+    -lPs, --ldapsPort Ldaps bind port (default: 1669)
+    -rP,  --rmiPort    rmi bind port (default: 1099)
+    -lP,  --ldapPort   Ldap bind port (default: 1389)
+    -hP,  --httpPort   Http bind port (default: 3456)
+    -u,   --user       ldap bound account
+    -p,   --PASSWD     ldap binding password
+    -v,   --version    Show version
+    -ga,  --gadgets   Show gadgets
+    -tP,  --TLSProxy  TLS port forwarding
+    -kF,  --keyFile   Path to the TLS private key file
+    -cF,  --certFile  Path to the TLS certificate file
+    -ak,  --AESkey    AES+BAse64 decryption of routes (default: 123)
+    -c,   --command    RMI this command
+    -he,  --help      Show this help
+    -j,   --jndi        starter
 ```
 
 ## JNDI启动
@@ -49,6 +54,14 @@ Usage: java -jar JYso-[version].jar -j [options]
 + 一般启动示例
 ```
 java -jar JYso-[version].jar -j -i 127.0.0.1
+```
+
++ 使用ldaps协议
+
+这里的cert.pem和key.pem需要是一个合法的TLS证书，使用`certbot`或者[ssl for free](https://www.sslforfree.com/)这种在线服务上申请即可
+
+```
+java -jar JYso-[version].jar -j -i 127.0.0.1 -tP -cF "cert.pem" -kF "key.pem"
 ```
 
 + 需要账号密码认证的情况下
