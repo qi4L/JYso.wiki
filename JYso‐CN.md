@@ -633,8 +633,10 @@ java -jar JYso-[version].jar -y -g CommonsCollections1 -p 'open -a Calculator.ap
 示例：
 
 ```shell
-java -jar JYso-[version].jar -y -g CommonsCollections3 -p LF-/tmp/evil.class -i
+java -jar JYso-[version].jar -y -g CommonsCollections3 -p LF-/tmp/evil.class
 ```
+
+对于 `TemplatesImpl` 使用该功能不会直接打印在回显上，需要-f来保存在使用
 
 这里的尾部必须加上-i，不然会出现生成的类字节没有写入的情况
 
