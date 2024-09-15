@@ -636,7 +636,7 @@ java -jar JYso-[version].jar -y -g CommonsCollections1 -p 'open -a Calculator.ap
 java -jar JYso-[version].jar -y -g CommonsCollections3 -p LF-/tmp/evil.class
 ```
 
-对于 `TemplatesImpl` 使用该功能不会直接打印在回显上，需要-f来保存在使用
+对于使用了 `TemplatesImpl` 的Gadget默认是做了TemplatesImpl缩减技术的使用该功能不会直接打印在回显上，需要-f来保存在使用，或者-b64来打印
 
 
 # URLDNS 探测目标类
