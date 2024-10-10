@@ -108,7 +108,7 @@ java -jar JYso-[version].jar -y -g [Gadget] -p "[EX-MS-MemShellClass]"
 是在目标服务器上的指定端口启动注册中心（如果没有），并向其中绑定恶意的后门类，配合 `com.qi4l.jndi.exploit.RMIBindExploit`
 进行命令执行
 
-# 解决 Shiro Header 头部过长问题：
+# 解决 Shiro Header 头部过长问题
 
 - 命令 `EX-DefineClassFromParameter`：从 request 中获取指定参数的值进行类加载
 
