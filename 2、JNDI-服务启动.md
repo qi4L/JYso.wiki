@@ -23,14 +23,14 @@ Usage: java -jar JYso-[version].jar -j [options]
     -j,   --jndi        starter
 ```
 
-## JNDI启动
 
-+ 一般启动示例
+
+# 一般启动
 ```
 java -jar JYso-[version].jar -j -i 127.0.0.1
 ```
 
-+ 使用ldaps协议
+# 使用ldaps协议启动
 
 这里的cert.pem和key.pem需要是一个合法的TLS证书，使用`certbot`或者[ssl for free](https://www.sslforfree.com/)这种在线服务上申请即可
 
@@ -38,7 +38,7 @@ java -jar JYso-[version].jar -j -i 127.0.0.1
 java -jar JYso-[version].jar -j -i 127.0.0.1 -tP -cF "cert.pem" -kF "key.pem"
 ```
 
-+ 需要账号密码认证的情况下
+# 需要账号密码认证的情况下
 ```shell
 java -jar JYso-[version].jar -j -i 127.0.0.1 -u "dc=ex" -p "123456"
 ```
