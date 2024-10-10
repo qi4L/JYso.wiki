@@ -1,4 +1,6 @@
-## 可选择的负载
+支持如 marshalsec 一样，生成各种载荷，来快速应对实战
+
+# 可选择的负载
 
 ```plain
 options.addOption("he1", "Hessian1", false, "Hessian1 Output");
