@@ -1,4 +1,4 @@
-JNDI injection payload 的**Gadget不区分大小写**与**Payload不区分大小写**。
+JNDI injection payload 的**Gadget与Payload不区分大小写**。
 
 ```
 对于 JNDI injection payload 是这一处的说明 ----+ 
