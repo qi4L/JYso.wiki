@@ -285,7 +285,7 @@ java -jar JYso-[version].jar -y -g CommonsCollections3 -p LF-/tmp/evil.class -f 
 | com.ibm.ws.webservices.engine.client.ServiceFactory                                  | WebSphere的ObjectFactory,可以远程加载jar,很少用到                                                    |
 | com.ibm.ws.client.applicationclient.ClientJ2CCFFactory                               |                                                                                           |
 | oracle.ucp.jdbc.PoolDataSourceImpl                                                   | 反序列化转getter(getConnection)转jdbc(h2)转所需要的DataSource中转类,weblogic依赖                          |
-| "org.hibernate.service.jdbc.connections.internal.DriverManagerConnectionProviderImpl | hibernate-core-4.x,比较低版本才有的类                                                              |
+| org.hibernate.service.jdbc.connections.internal.DriverManagerConnectionProviderImpl | hibernate-core-4.x,比较低版本才有的类                                                              |
 
 本项目参考了 kezibei 师傅的 URLDNS 项目，实际情况可能有如下几种情况导致问题：
 
