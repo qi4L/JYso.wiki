@@ -69,8 +69,7 @@ java -cp JYso-[version].jar com.qi4l.Jyso.exploit.JRMPListener 1099 -g CommonsCo
 
 新版jdk中已修复
 
-![image](https://github.com/user-attachments/assets/97d335ec-2812-4713-92a4-14ee5e5d5d83)
-
+![image](https://github.com/user-attachments/assets/d9e290ee-b3b2-4c51-8a69-48f123eee5a6)
 
 # onlyref
 
