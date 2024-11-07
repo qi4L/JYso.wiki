@@ -25,7 +25,7 @@ Usage: java -jar JYso-[version].jar -j [options]
 
 # 一般启动
 ```
-java -jar JYso-[version].jar -j -i 127.0.0.1
+java -jar JYso-[version].jar -j
 ```
 
 # 使用ldaps协议
