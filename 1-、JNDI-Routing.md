@@ -51,27 +51,11 @@ ldap://127.0.0.1:1389/TomcatJdbc/M-EX-MS-TFMSFromJMX-gz/org.apache.tomcat.dbcp.d
 
 # ldap2rmi
 
-用于trustSerialData 绕过
-
-在JDK20+版本中com.sun.jndi.ldap.object.trustSerialData属性默认为false，无法在com.sun.jndi.ldap.Obj#decodeObject中反序列化
-
-通过设置javaRemoteLocation来使用com.sun.jndi.ldap.Obj#decodeRmiObject还原Factory对象，从ldap转换成rmi进行绕过
-
-需要启动两次JYso
-
-```
-java -jar JYso-[version].jar -j -i 127.0.0.1
-```
-
-```
-java -cp JYso-[version].jar com.qi4l.JYso.exploit.JRMPListener 1099 -g CommonsCollections1 -p calc
-```
+属于多此一举，写进去单纯记录方法
 
 # onlyref
 
-同上用于trustSerialData 绕过
-
-自 JDK 21 开始 com.sun.jndi.ldap.object.trustSerialData 参数默认为 false, 即无法通过 LDAP 协议触发反序列化
+一样多此一举
 
 利用本地Factory进行攻击时，可以通过设置objectClass为javaNamingReference来避免进行反序列化，利用decodeReference来还原Factory对象
 
