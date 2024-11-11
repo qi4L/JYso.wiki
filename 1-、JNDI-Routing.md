@@ -33,6 +33,8 @@ tomcat-embed-core || tomcat-catalina <= 9.0.62 （Spring Boot Starter Tomcat <= 
 
 # jdbcBypass1
 
+JDK17及其以下，用这个
+
 可选factoryType
 ```
 org.apache.tomcat.dbcp.dbcp2.BasicDataSourceFactory
