@@ -19,7 +19,7 @@ Usage: java -jar JYso-[version].jar -j [options]
     -cF,  --certFile  Path to the TLS certificate file
     -ak,  --AESkey    AES+BAse64 decryption of routes (default: 123)
     -c,   --command    RMI this command
-    -he,  --help      Show this help
+    -h,  --help      Show this help
     -j,   --jndi        starter
 ```
 
