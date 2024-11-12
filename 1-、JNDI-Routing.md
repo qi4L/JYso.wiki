@@ -16,6 +16,8 @@ Oracle JDK 11.0.1, 8u191, 7u201, and 6u211及以后的版本，为了限制LDAP�
 
 本地工厂类加载方式打入
 
+依赖 org.apache.naming.factory.BeanFactory 构造EL表达式
+
 9.0.63后forceString选项已作为安全强化措施删除。
 tomcat-embed-core || tomcat-catalina <= 9.0.62 （Spring Boot Starter Tomcat <= 2.6.7）可用。
 
