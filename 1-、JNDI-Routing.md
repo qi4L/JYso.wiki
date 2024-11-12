@@ -40,7 +40,7 @@ ldap://127.0.0.1:1389/groovy/command/calc
 
 # jdbcBypass1
 
-JDK17及其以下，用这个
+JDK版本 < 20
 
 可选factoryType
 ```
