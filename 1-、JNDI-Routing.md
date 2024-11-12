@@ -25,7 +25,7 @@ tomcat-embed-core || tomcat-catalina <= 9.0.62 （Spring Boot Starter Tomcat <= 
 
 通过反序列化触发 gadget。
 
-# GroovyBypass
+# Groovy
 
 通过 groovy.lang.GroovyShell 来构造命令执行。
 
