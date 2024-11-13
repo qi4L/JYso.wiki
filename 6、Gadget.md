@@ -251,41 +251,41 @@ java -jar JYso-[version].jar -y -g CommonsCollections3 -p LF-/tmp/evil.class -f 
 |                                             | all                     |                                                                                                                                                                                   | 全部检测                                                                               |
 |                                             | jndiall                 |                                                                                                                                                                                   |                                                                                    |
 
-| jndiall 关键类                                                                          | 说明                                                                                        |
-|--------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------|
-| org.apache.naming.factory.BeanFactory                                                | 最经典的ObjectFactory,有它+低版本tomcat意味着可以执行单String方法                                            |
-| org.apache.catalina.filters.CsrfPreventionFilter$NonceCache                          | tomcat9.0.63/8.5.79高版本才有的类,有这个代表无法再用BeanFactory的forceString                               |
-| javax.el.ELProcessor                                                                 | 和BeanFactory最经典的配合                                                                        |
-| org.yaml.snakeyaml.Yaml                                                              | 知名YAML序列化,可以跟BeanFactory配合                                                                |
-| com.thoughtworks.xstream.XStream                                                     | 知名XML序列化,可以跟BeanFactory配合                                                                 |
-| org.mvel2.sh.ShellSession                                                            | mvel语法,可以跟BeanFactory配合                                                                   |
-| org.apache.tomcat.jdbc.naming.GenericNamingResourcesFactory                          | 高版本tomcat和低版本tomcat没有forceString时的替代类,和BeanFactory一样只能调setter,但BeanFactory会检测setter所对应的属性 |
-| org.apache.commons.configuration.SystemConfiguration                                 | 配合GenericNamingResourcesFactory可以篡改jdk环境变量                                                |
-| org.apache.commons.configuration2.SystemConfiguration                                | 配合GenericNamingResourcesFactory可以篡改jdk环境变量                                                |
-| org.apache.groovy.util.SystemUtil                                                    | groovy >= 3.0才有,配合GenericNamingResourcesFactory可以篡改jdk环境变量                                |
-| org.apache.batik.swing.JSVGCanvas                                                    | 远程加载svg造成XSS,XXE,RCE                                                                      |
-| org.apache.catalina.users.MemoryUserDatabaseFactory                                  | 配合UserDatabase可以XXE,写文件                                                                   |
-| org.apache.catalina.UserDatabase                                                     | 配合MemoryUserDatabaseFactory可以XXE,写文件                                                      |
-| org.apache.tomcat.dbcp.dbcp.BasicDataSourceFactory                                   | 以下均为DataSourceFactory,可以造成jdbc                                                            |
-| org.apache.tomcat.dbcp.dbcp2.BasicDataSourceFactory                                  |                                                                                           |
-| org.apache.commons.dbcp.BasicDataSourceFactory                                       |                                                                                           |
-| org.apache.commons.dbcp2.BasicDataSourceFactory                                      |                                                                                           |
-| org.apache.tomcat.jdbc.pool.DataSourceFactory                                        |                                                                                           |
-| com.alibaba.druid.pool.DruidDataSourceFactory                                        |                                                                                           |
-| com.zaxxer.hikari.HikariJNDIFactory                                                  |                                                                                           |
-| org.h2.Driver                                                                        | h2 jdbc,可以RCE                                                                             |
-| org.postgresql.Driver                                                                | postgresql,可以远程加载XML执行SPEL,可以写文件                                                          |
-| org.springframework.context.support.ClassPathXmlApplicationContext                   | postgresql RCE依赖spring环境                                                                  |
-| com.mysql.jdbc.Driver                                                                | mysql,可以二次反序列化,可以读文件,可以XXE                                                                |
-| com.mysql.cj.jdbc.Driver                                                             |                                                                                           |
-| com.mysql.fabric.jdbc.FabricMySQLDriver                                              |                                                                                           |
-| oracle.jdbc.driver.OracleDriver                                                      | oracle,可以带出机器用户名                                                                          |
-| com.ibm.db2.jcc.DB2Driver                                                            | db2,可以写文件                                                                                 |
-| COM.ibm.db2.jcc.DB2Driver                                                            |                                                                                           |
-| com.ibm.ws.webservices.engine.client.ServiceFactory                                  | WebSphere的ObjectFactory,可以远程加载jar,很少用到                                                    |
-| com.ibm.ws.client.applicationclient.ClientJ2CCFFactory                               |                                                                                           |
-| oracle.ucp.jdbc.PoolDataSourceImpl                                                   | 反序列化转getter(getConnection)转jdbc(h2)转所需要的DataSource中转类,weblogic依赖                          |
-| org.hibernate.service.jdbc.connections.internal.DriverManagerConnectionProviderImpl | hibernate-core-4.x,比较低版本才有的类                                                              |
+| jndiall 关键类                                                                              | 说明                                                                                        |
+|------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------|
+| org.apache.naming.factory.BeanFactory                                                    | 最经典的ObjectFactory,有它+低版本tomcat意味着可以执行单String方法                                            |
+| org.apache.catalina.filters.<br/>CsrfPreventionFilter$NonceCache                         | tomcat9.0.63/8.5.79高版本才有的类,有这个代表无法再用BeanFactory的forceString                               |
+| javax.el.ELProcessor                                                                     | 和BeanFactory最经典的配合                                                                        |
+| org.yaml.snakeyaml.Yaml                                                                  | 知名YAML序列化,可以跟BeanFactory配合                                                                |
+| com.thoughtworks.xstream.XStream                                                         | 知名XML序列化,可以跟BeanFactory配合                                                                 |
+| org.mvel2.sh.ShellSession                                                                | mvel语法,可以跟BeanFactory配合                                                                   |
+| org.apache.tomcat.jdbc.naming.<br/>GenericNamingResourcesFactory                         | 高版本tomcat和低版本tomcat没有forceString时的替代类,和BeanFactory一样只能调setter,但BeanFactory会检测setter所对应的属性 |
+| org.apache.commons.configuration.<br/>SystemConfiguration                                | 配合GenericNamingResourcesFactory可以篡改jdk环境变量                                                |
+| org.apache.commons.configuration2.<br/>SystemConfiguration                               | 配合GenericNamingResourcesFactory可以篡改jdk环境变量                                                |
+| org.apache.groovy.util.SystemUtil                                                        | groovy >= 3.0才有,配合GenericNamingResourcesFactory可以篡改jdk环境变量                                |
+| org.apache.batik.swing.JSVGCanvas                                                        | 远程加载svg造成XSS,XXE,RCE                                                                      |
+| org.apache.catalina.users.<br/>MemoryUserDatabaseFactory                                 | 配合UserDatabase可以XXE,写文件                                                                   |
+| org.apache.catalina.UserDatabase                                                         | 配合MemoryUserDatabaseFactory可以XXE,写文件                                                      |
+| org.apache.tomcat.dbcp.dbcp.BasicDataSourceFactory                                       | 以下均为DataSourceFactory,可以造成jdbc                                                            |
+| org.apache.tomcat.dbcp.dbcp2.BasicDataSourceFactory                                      |                                                                                           |
+| org.apache.commons.dbcp.BasicDataSourceFactory                                           |                                                                                           |
+| org.apache.commons.dbcp2.BasicDataSourceFactory                                          |                                                                                           |
+| org.apache.tomcat.jdbc.pool.DataSourceFactory                                            |                                                                                           |
+| com.alibaba.druid.pool.DruidDataSourceFactory                                            |                                                                                           |
+| com.zaxxer.hikari.HikariJNDIFactory                                                      |                                                                                           |
+| org.h2.Driver                                                                            | h2 jdbc,可以RCE                                                                             |
+| org.postgresql.Driver                                                                    | postgresql,可以远程加载XML执行SPEL,可以写文件                                                          |
+| org.springframework.context.support.<br/>ClassPathXmlApplicationContext                  | postgresql RCE依赖spring环境                                                                  |
+| com.mysql.jdbc.Driver                                                                    | mysql,可以二次反序列化,可以读文件,可以XXE                                                                |
+| com.mysql.cj.jdbc.Driver                                                                 |                                                                                           |
+| com.mysql.fabric.jdbc.FabricMySQLDriver                                                  |                                                                                           |
+| oracle.jdbc.driver.OracleDriver                                                          | oracle,可以带出机器用户名                                                                          |
+| com.ibm.db2.jcc.DB2Driver                                                                | db2,可以写文件                                                                                 |
+| COM.ibm.db2.jcc.DB2Driver                                                                |                                                                                           |
+| com.ibm.ws.webservices.engine.client.<br/>ServiceFactory                                 | WebSphere的ObjectFactory,可以远程加载jar,很少用到                                                    |
+| com.ibm.ws.client.applicationclient.<br/>ClientJ2CCFFactory                              |                                                                                           |
+| oracle.ucp.jdbc.PoolDataSourceImpl                                                       | 反序列化转getter(getConnection)转jdbc(h2)转所需要的DataSource中转类,weblogic依赖                          |
+| org.hibernate.service.jdbc.connections.<br/>internal.DriverManagerConnectionProviderImpl | hibernate-core-4.x,比较低版本才有的类                                                              |
 
 本项目参考了 kezibei 师傅的 URLDNS 项目，实际情况可能有如下几种情况导致问题：
 
