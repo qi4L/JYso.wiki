@@ -5,22 +5,22 @@
 ```
 Usage: java -jar JYso-[version].jar -j [options]
   Options:
-  * -i,  --ip         Local ip address  (default: 0.0.0.0)
-    -lPs, --ldapsPort Ldaps bind port (default: 1669)
+  * -i,   --ip         Local ip address  (default: 0.0.0.0)
+    -lPs, --ldapsPort  Ldaps bind port (default: 1669)
     -rP,  --rmiPort    rmi bind port (default: 1099)
     -lP,  --ldapPort   Ldap bind port (default: 1389)
     -hP,  --httpPort   Http bind port (default: 3456)
     -u,   --user       ldap bound account
     -p,   --PASSWD     ldap binding password
     -v,   --version    Show version
-    -ga,  --gadgets   Show gadgets
-    -tP,  --TLSProxy  TLS port forwarding
-    -kF,  --keyFile   Path to the TLS private key file
-    -cF,  --certFile  Path to the TLS certificate file
-    -ak,  --AESkey    AES+BAse64 decryption of routes (default: 123)
+    -ga,  --gadgets    Show gadgets
+    -tP,  --TLSProxy   TLS port forwarding
+    -kF,  --keyFile    Path to the TLS private key file
+    -cF,  --certFile   Path to the TLS certificate file
+    -ak,  --AESkey     AES+BAse64 decryption of routes (default: 123)
     -c,   --command    RMI this command
-    -h,   --help      Show this help
-    -j,   --jndi        starter
+    -h,   --help       Show this help
+    -j,   --jndi       starter
 ```
 
 # 一般启动
