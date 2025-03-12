@@ -3,9 +3,9 @@
 ```text7
 [root]#~  Usage: java -jar JYso-[version].jar -y -g [payload] -p [command] [options]
 [root]#~  Available payload types:
-     Payload                                     Authors                                Dependencies                                                                                                                                                                        
-     -------                                     -------                                ------------                                                                                                                                                                        
-            AspectJWeaver                               @Jang                                  aspectjweaver:1.9.2, commons-collections:3.2.2
+       Payload                                     Authors                                Dependencies                                                                                                                                                                        
+       -------                                     -------                                ------------                                                                                                                                                                        
+       AspectJWeaver                               @Jang                                  aspectjweaver:1.9.2, commons-collections:3.2.2
        AspectJWeaver2                              @QI4L                                  aspectjweaver:1.9.2, commons-collections:3.2.2
        BeanShell1                                  @pwntester, @cschneider4711            bsh:2.0b5
        BeanShell2                                  @killer                                bsh:2.0b1
