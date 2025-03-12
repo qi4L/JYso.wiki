@@ -5,95 +5,101 @@
 [root]#~  Available payload types:
      Payload                                     Authors                                Dependencies                                                                                                                                                                        
      -------                                     -------                                ------------                                                                                                                                                                        
-     AspectJWeaver                               @Jang                                  aspectjweaver:1.9.2, commons-collections:3.2.2                                                                                                                                
-     AspectJWeaver2                              @QI4L                                  aspectjweaver:1.9.2, commons-collections:3.2.2                                                                                                                                    
-     BeanShell1                                  @pwntester, @cschneider4711            bsh:2.0b5
-     BeanShell2                                  @killer                                bsh:2.0b1                                                                                                                                                                         
-     C3P0                                        @mbechler                              c3p0:0.9.5.2, mchange-commons-java:0.2.11                                                                                                                                          
-     C3P02                                       @QI4L                                  c3p0:0.9.5.2, mchange-commons-java:0.2.11, tomcat:8.5.35                                                                                                           
-     C3P03                                       @QI4L                                  c3p0:0.9.5.2, mchange-commons-java:0.2.11, tomcat:8.5.35, groovy:2.3.9                                                                                                              
-     C3P04                                       @QI4L                                  c3p0:0.9.5.2, mchange-commons-java:0.2.11, tomcat:8.5.35, snakeyaml:1.30                                                                                                            
-     C3P092                                      @mbechler                              c3p0:0.9.2-pre2-RELEASE ~ 0.9.5-pre8, mchange-commons-java:0.2.11                                                                                                                   
-     C3P0JDBC                                    @Unam4                                 c3p0:0.9.5.2, com.alibaba.fastjson1.X                               
-     C3P0JNDI                                    @Unam4                                 c3p0:0.9.5.2, com.alibaba.fastjson1.X                               
-     C3P0JNDI2                                   @Unam4                                 c3p0:0.9.5.2, com.alibaba.fastjson1.X
-     Click1                                      @artsploit                             click-nodeps:2.3.0, javax.servlet-api:3.1.0                                                                                                                                         
-     Clojure                                     @JackOfMostTrades                      clojure:1.8.0                                                                                                                                                                       
-     CommonsBeanutils1                           @frohoff                               commons-beanutils:1.9.2, commons-collections:3.1, commons-logging:1.2                                                                                                               
-     CommonsBeanutils1183NOCC                    @QI4L                                  commons-beanutils:1.8.3
-     CommonsBeanutils2183NOCC                                                           commons-beanutils:1.8.3
-     CommonsBeanutils3183                                                                                                                                                                 
-     CommonsBeanutils1JDBC                       @QI4L                                  commons-beanutils:1.9.2, commons-collections:3.1, commons-logging:1.2                                                                                                               
-     CommonsBeanutils2                           @CCKUAILONG                            commons-beanutils:1.9.2                                                                                                                                                             
-     CommonsBeanutils2JDBC                       @QI4L                                  commons-beanutils:1.9.2  
-     CommonsBeanutils3
-     CommonsBeanutils4
-     CommonsBeanutils5                                                                  commons-beanutils:1.6.1                                                                                         
-     CommonsBeanutils2NOCC                                                              commons-beanutils:1.8.3, commons-logging:1.2                                                                                                                                        
-     CommonsBeanutilsAttrCompare                 @水滴                                   commons-beanutils:1.9.2                                                                                                                                                           
-     CommonsBeanutilsAttrCompare183              @SummerSec                             commons-beanutils:1.8.3                                                                                                                                                             
-     CommonsBeanutilsObjectToStringComparator    @水滴                                   commons-beanutils:1.9.2, commons-lang3:3.10                                                                                                                                       
-     CommonsBeanutilsObjectToStringComparator183 @SummerSec                             commons-beanutils:1.8.3, commons-lang3:3.10                                                                                                                                         
-     CommonsBeanutilsPropertySource              @SummerSec                             commons-beanutils:1.9.2, log4j-core:2.17.1                                                                                                                                          
-     CommonsBeanutilsPropertySource183           @SummerSec                             commons-beanutils:1.9.2, log4j-core:2.17.1                                                                                                                                          
-     CommonsCollections1                         @frohoff                               commons-collections:3.1                                                                                                                                                                                                                                                                                                                    
-     CommonsCollections2                         @frohoff                               commons-collections4:4.0                                                                                                                                                            
-     CommonsCollections3                         @frohoff                               commons-collections:3.1                                                                                                                                                             
-     CommonsCollections4                         @frohoff                               commons-collections4:4.0                                                                                                                                                            
-     CommonsCollections5                         @matthias_kaiser, @jasinner            commons-collections:3.1                                                                                                                                                             
-     CommonsCollections6                         @matthias_kaiser                       commons-collections:3.1                                                                                                                                                             
-     CommonsCollections7                         @scristalli, @hanyrax, @EdoardoVignati commons-collections:3.1                                                                                                                                                             
-     CommonsCollections8                         @navalorenzo                           commons-collections4:4.0                                                                                                                                                            
-     CommonsCollections9                         @梅子酒                                 commons-collections:3.2.1                                                                                                                                                        
-     CommonsCollections10                                                               commons-collections:3.2.1                                                                                                                                                           
-     CommonsCollections11                                                                                                                                                                                                                                                   
-     CommonsCollections12                                                               commons-collections:3.2.1
-     CommonsCollections13                        @Jayl1n                                commons-collections:3.2.1
-     CommonsCollections14                        @Unam4                                 commons-collections:3.1                                             
-     CommonsCollections15                        @Unam4                                 commons-collections:3.1                                             
-     CommonsCollections16                        @Unam4                                 commons-collections:3.1, jdk<=8u70
-     CommonsCollectionsK1                                                               commons-collections:3.1                                                                                                                                                                                                                                                                                                                                                    
-     CommonsCollectionsK2                                                               commons-collections:4.0                                                                                                                                                             
-     CommonsCollectionsK3                        @matthias_kaiser                       commons-collections:3.1                                                                                                                                                             
-     CommonsCollectionsK4                        @matthias_kaiser                       commons-collections:4.0                                                                                                                                                             
-     CommonsCollectionsK5                        @QI4L                                  commons-collections:4.0                                                                                                                                                             
-     CommonsCollectionsK6                        @QI4L                                  commons-collections:4.0                                                                                                                                                             
-     Fastjson1                                                                                                                                                                                                                                                              
-     Fastjson2
-     FileUpload1                                                                                                                                                                                                                                                              
-     Groovy1                                     @frohoff                               groovy:2.3.9                                                                                                                                                                        
-     Groovy2                                     @Unam4                                 groovy <2.4.3
-     Hibernate1                                  @mbechler                              hibernate-core:4.3.11.Final, aopalliance:1.0, jboss-logging:3.3.0.Final, javax.transaction-api:1.2, dom4j:1.6.1                                                                     
-     Hibernate2                                  @mbechler                              hibernate-core:4.3.11.Final, aopalliance:1.0, jboss-logging:3.3.0.Final, javax.transaction-api:1.2, dom4j:1.6.1                                                                     
-     JBossInterceptors1                          @matthias_kaiser                       javassist:3.12.1.GA, jboss-interceptor-core:2.0.0.Final, cdi-api:1.0-SP1, javax.interceptor-api:3.1, jboss-interceptor-spi:2.0.0.Final, slf4j-api:1.7.21                            
-     JRE8u20                                     @frohoff                                                                                                                                                                                                                   
-     JRE8u20_2                                                                                                                                                                                                                                                              
-     JRMPClient                                  @mbechler                                                                                                                                                                                                                  
-     JRMPClient_Activator                        @mbechler                                                                                                                                                                                                                  
-     JRMPClient_Obj                              @mbechler                                                                                                                                                                                                                  
-     JRMPListener                                @mbechler                                                                                                                                                                                                                  
-     JSON1                                       @mbechler                              json-lib:jar:jdk15:2.4, spring-aop:4.1.4.RELEASE, aopalliance:1.0, commons-logging:1.2, commons-lang:2.6, ezmorph:1.0.6, commons-beanutils:1.9.2, spring-core:4.1.4.RELEASE, commons-collections:3.1
-     Jackson                                                                                                                                                                                                                                                                
-     JacksonLdapAttr                                                                                                                                                                                                                                                        
-     JavassistWeld1                              @matthias_kaiser                       javassist:3.12.1.GA, weld-core:1.1.33.Final, cdi-api:1.0-SP1, javax.interceptor-api:3.1, jboss-interceptor-spi:2.0.0.Final, slf4j-api:1.7.21                                        
-     Jdk7u21                                     @frohoff                                                                                                                                                                                                                   
-     Jdk7u21variant                              @potats0                                                                                                                                                                                                                   
-     Jython1                                     @pwntester, @cschneider4711            jython-standalone:2.5.2                                                                                                                                                             
-     MozillaRhino1                               @matthias_kaiser                       js:1.7R2                                                                                                                                                                            
-     MozillaRhino2                               @_tint0                                js:1.7R2                                                                                                                                                                            
-     Myfaces1                                    @mbechler                                                                                                                                                                                                                  
-     Myfaces2                                                                                                                                                                                                                                                               
-     ROME                                        @mbechler                              rome:1.0                                                                                                                                                                            
-     ROME2                                                                              rome:1.0               
-     ROME3                                       @Firebasky                             rome:1.0                                                                                                                                                             
-     RenderedImage                                                                      jai-codec-1.1.3                                                                                                                                                                     
-     SignedObject                                                                                                                                                                                                                                                           
-     Spring1                                     @frohoff                               spring-core:4.1.4.RELEASE, spring-beans:4.1.4.RELEASE                                                                                                                               
-     Spring2                                     @mbechler                              spring-core:4.1.4.RELEASE, spring-aop:4.1.4.RELEASE, aopalliance:1.0, commons-logging:1.2                                                                                           
-     Spring3                                                                            spring-tx:5.2.3.RELEASE, spring-context:5.2.3.RELEASE, javax.transaction-api:1.2                                                                                                    
-     URLDNS                                      @gebl                                                                                                                                                                                                                      
-     Vaadin1                                     @kai_ullrich                           vaadin-server:7.7.14, vaadin-shared:7.7.14                                                                                                                                          
-     Wicket1                                     @jacob-baines                          wicket-util:6.23.0, slf4j-api:1.6.4                                                                                                                                                 
+            AspectJWeaver                               @Jang                                  aspectjweaver:1.9.2, commons-collections:3.2.2
+       AspectJWeaver2                              @QI4L                                  aspectjweaver:1.9.2, commons-collections:3.2.2
+       BeanShell1                                  @pwntester, @cschneider4711            bsh:2.0b5
+       BeanShell2                                  @killer                                bsh:2.0b1
+       BindingEnumeration
+       C3P0                                        @mbechler                              c3p0:0.9.5.2, mchange-commons-java:0.2.11
+       C3P02                                       @QI4L                                  c3p0:0.9.5.2, mchange-commons-java:0.2.11, tomcat:8.5.35
+       C3P03                                       @QI4L                                  c3p0:0.9.5.2, mchange-commons-java:0.2.11, tomcat:8.5.35, groovy:2.3.9
+       C3P04                                       @QI4L                                  c3p0:0.9.5.2, mchange-commons-java:0.2.11, tomcat:8.5.35, snakeyaml:1.30
+       C3P092                                      @mbechler                              c3p0:0.9.2-pre2-RELEASE ~ 0.9.5-pre8, mchange-commons-java:0.2.11
+       C3P0JDBC                                    @Unam4                                 c3p0:0.9.5.2, com.alibaba.fastjson1.X
+       C3P0JNDI                                    @Unam4                                 c3p0:0.9.5.2, com.alibaba.fastjson1.X
+       C3P0JNDI2                                   @Unam4                                 c3p0:0.9.5.2, com.alibaba.fastjson1.X
+       C3P0RefDataSource
+       C3P0WrapperConnPool
+       Click1                                      @artsploit                             click-nodeps:2.3.0, javax.servlet-api:3.1.0
+       Clojure                                     @JackOfMostTrades                      clojure:1.8.0
+       CommonsBeanutils160                                                                commons-beanutils:1.6.0
+       CommonsBeanutils192                         @frohoff                               commons-beanutils:1.9.2, commons-collections:3.1, commons-logging:1.2
+       CommonsBeanutils1183                                                               commons-beanutils:1.8.3, commons-beanutils:1.7X
+       CommonsBeanutils2183                                                               commons-beanutils:1.8.3, commons-beanutils:1.7X
+       CommonsBeanutils3183                                                               commons-beanutils:1.8.3, commons-beanutils:1.7X
+       CommonsBeanutilsAttrCompare183              @SummerSec                             commons-beanutils:1.8.3, commons-beanutils:1.7X
+       CommonsBeanutilsAttrCompare192              @水滴                                    commons-beanutils:1.9.2
+       CommonsBeanutilsJDBC                        @QI4L                                  commons-beanutils:1.9.2
+       CommonsBeanutilsJNDI                                                               commons-beanutils:1.9.2, commons-collections:3.1
+       CommonsBeanutilsObjectToStringComparator183 @SummerSec                             commons-beanutils:1.8.3, commons-lang3:3.10, commons-beanutils:1.7X
+       CommonsBeanutilsObjectToStringComparator192 @水滴                                    commons-beanutils:1.9.2, commons-lang3:3.10
+       CommonsBeanutilsPropertySource183           @SummerSec                             commons-beanutils:1.8.3, commons-beanutils:1.7X
+       CommonsBeanutilsPropertySource192           @SummerSec                             commons-beanutils:1.9.2
+       CommonsCollections1                         @frohoff                               commons-collections:3.1
+       CommonsCollections2                         @frohoff                               commons-collections4:4.0
+       CommonsCollections3                         @frohoff                               commons-collections:3.1
+       CommonsCollections4                         @frohoff                               commons-collections4:4.0
+       CommonsCollections5                         @matthias_kaiser, @jasinner            commons-collections:3.1
+       CommonsCollections6                         @matthias_kaiser                       commons-collections:3.1
+       CommonsCollections7                         @scristalli, @hanyrax, @EdoardoVignati commons-collections:3.1
+       CommonsCollections8                         @navalorenzo                           commons-collections4:4.0
+       CommonsCollections9                         @梅子酒                                 commons-collections:3.2.1
+       CommonsCollections10                                                               commons-collections:3.2.1
+       CommonsCollections11
+       CommonsCollections12                        @Jayl1n                                commons-collections:3.2.1
+       CommonsCollections13                        @Unam4                                 commons-collections:3.1
+       CommonsCollectionsK1                                                               commons-collections:3.1
+       CommonsCollectionsK2                                                               commons-collections:4.0
+       CommonsCollectionsK3                        @matthias_kaiser                       commons-collections:3.1
+       CommonsCollectionsK4                        @matthias_kaiser                       commons-collections:4.0
+       Fastjson1
+       Fastjson2
+       FileUpload1
+       Groovy
+       Groovy1                                     @frohoff                               groovy:2.3.9
+       Groovy2                                     @Unam4                                 groovy <2.4.3
+       Hibernate1                                  @mbechler                              hibernate-core:4.3.11.Final, aopalliance:1.0, jboss-logging:3.3.0.Final, javax.transaction-api:1.2, dom4j:1.6.1
+       Hibernate2                                  @mbechler                              hibernate-core:4.3.11.Final, aopalliance:1.0, jboss-logging:3.3.0.Final, javax.transaction-api:1.2, dom4j:1.6.1
+       Hibernate3JDBC                              @Unam4                                 hibernate-core <= 4.1.12.Fina, com.alibaba.fastjson 1.X
+       ImageIO
+       JBossInterceptors1                          @matthias_kaiser                       javassist:3.12.1.GA, jboss-interceptor-core:2.0.0.Final, cdi-api:1.0-SP1, javax.interceptor-api:3.1, jboss-interceptor-spi:2.0.0.Final, slf4j-api:1.7.21
+       JRE8u20                                     @frohoff
+       JRE8u20_2
+       JRMPClient                                  @mbechler
+       JRMPClient_Activator                        @mbechler
+       JRMPClient_Obj                              @mbechler
+       JRMPListener                                @mbechler
+       JSON1                                       @mbechler                              json-lib:jar:jdk15:2.4, spring-aop:4.1.4.RELEASE, aopalliance:1.0, commons-logging:1.2, commons-lang:2.6, ezmorph:1.0.6, commons-beanutils:1.9.2, spring-core:4.1.4.RELEASE, commons-collections:3.1
+       Jackson
+       JacksonLdapAttr
+       JavassistWeld1                              @matthias_kaiser                       javassist:3.12.1.GA, weld-core:1.1.33.Final, cdi-api:1.0-SP1, javax.interceptor-api:3.1, jboss-interceptor-spi:2.0.0.Final, slf4j-api:1.7.21
+       JdbcRowSet
+       Jdk7u21                                     @frohoff
+       Jdk7u21variant                              @potats0
+       Jython1                                     @pwntester, @cschneider4711            jython-standalone:2.5.2
+       LazySearchEnumeration
+       MozillaRhino1                               @matthias_kaiser                       js:1.7R2
+       MozillaRhino2                               @_tint0                                js:1.7R2
+       Myfaces1                                    @mbechler
+       Myfaces2
+       ROME                                        @mbechler                              rome:1.0
+       ROME2                                                                              rome:1.0
+       ROME3                                       @Firebasky                             rome:1.0
+       ROMEJDBC
+       RenderedImage                                                                      jai-codec-1.1.3
+       Resin
+       ServiceLoader
+       SignedObject
+       Spring1                                     @frohoff                               spring-core:4.1.4.RELEASE, spring-beans:4.1.4.RELEASE
+       Spring2                                     @mbechler                              spring-core:4.1.4.RELEASE, spring-aop:4.1.4.RELEASE, aopalliance:1.0, commons-logging:1.2
+       Spring3                                                                            spring-tx:5.2.3.RELEASE, spring-context:5.2.3.RELEASE, javax.transaction-api:1.2
+       SpringAbstractBeanFactoryPointcutAdvisor
+       SpringPartiallyComparableAdvisorHolder
+       SpringPropertyPathFactory
+       URLDNS                                      @gebl
+       Vaadin1                                     @kai_ullrich                           vaadin-server:7.7.14, vaadin-shared:7.7.14
+       Wicket1                                     @jacob-baines                          wicket-util:6.23.0, slf4j-api:1.6.4
+       Xbean                                                                                                                                                
 
 
 
