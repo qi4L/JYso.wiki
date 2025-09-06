@@ -30,10 +30,10 @@ java -jar JYso-[version].jar -j
 
 # 使用ldaps协议
 
-这里的cert.pem和key.pem需要是一个合法的TLS证书，使用`certbot`或者[ssl for free](https://www.sslforfree.com/)这种在线服务上申请即可
+申请JKS格式的证书文件
 
 ```
-java -jar JYso-[version].jar -j -i 127.0.0.1 -tP -cF "cert.pem" -kF "key.pem"
+java -jar JYso-[version].jar -j -t -cF "cert.jks" -kP "123456"
 ```
 
 # 需要账号密码认证的情况下
@@ -61,7 +61,7 @@ http://127.0.0.1:3456/setPathAlias?a=whoami
 
 + 对路由加密反溯源，启动时需要把 AESkey 加上
 ```
-java -jar JYso-2.6.jar -j -i 127.0.0.1 -ak 3yWm2mOpXudIPTqM
+java -jar JYso-2.6.jar -j -ak 3yWm2mOpXudIPTqM
 ```
 
 ![](https://gallery-1304405887.cos.ap-nanjing.myqcloud.com/markdown%E5%BE%AE%E4%BF%A1%E6%88%AA%E5%9B%BE_20230704215102.png)
