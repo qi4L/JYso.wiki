@@ -90,7 +90,7 @@ java -jar JYso-[version].jar -y -g [Gadget] -p "[EX-MS-MemShellClass]"
 
 - `EX-MS-TWSMSFromThread` : `CMD` 命令回显 WebSocket 内存马
 - `EX-MS-TEXMSFromThread` : `CMD` 命令回显 Executor 内存马
-- `EX-MS-TUGMSFromJMXuP` : `CMD` 命令回显 Upgrade 内存马
+- `EX-MS-TUGMSFromJMX` : `CMD` 命令回显 Upgrade 内存马
 
 对于一些非常规的环境，本项目还提供了基于 Java 原生的 RMI 内存马及命令回显方式，通过向 RMI 注册中心绑定一个恶意类，可以随时调用执行命令并回显，使用方法例子如下：
 
