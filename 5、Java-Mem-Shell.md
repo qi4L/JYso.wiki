@@ -114,3 +114,5 @@ java -jar JYso-[version].jar -y -g [Gadget] -p "[EX-MS-MemShellClass]"
 
 在 shiro 等环境下，直接打内存马会出现 header 太长的问题，需要进行一个中转
 从 Parameter 默认为 "dc" 中取字符进行 base64 decode，然后进行类加载，参考 ShiroAttack2
+
+这个方法也可以用于加载别处生成的内存马
