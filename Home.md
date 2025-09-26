@@ -2,6 +2,8 @@
 
 ----------
 
+这是一个不完整的示例，更详细的需要阅读文档
+
 ```text
 [+] Basic Queries
     ldap://127.0.0.1:1389/Basic/M-EX-AllEcho
